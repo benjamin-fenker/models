@@ -1,0 +1,15 @@
+{
+  "name": "skylight-mcp-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "supergateway --stdio \"npx --no-install @eaglebyte/skylight-mcp\" --port ${PORT:-3000} --cors"
+  },
+  "dependencies": {
+    "@eaglebyte/skylight-mcp": "^1.1.7",
+    "supergateway": "^3.4.3"
+  }
+}
